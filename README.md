@@ -7,9 +7,9 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 
 You can also download and run it offline in the Releases tab.
 
-<img width="1513" height="810" alt="image" src="https://github.com/user-attachments/assets/daa52b8c-2e56-4b71-bb67-e4e3b1f2e39a" />
-
 <img width="1227" height="436" alt="image" src="https://github.com/user-attachments/assets/5f09427a-ff67-48da-ac80-468773d41b11" />
+
+<img width="1513" height="810" alt="image" src="https://github.com/user-attachments/assets/daa52b8c-2e56-4b71-bb67-e4e3b1f2e39a" />
 
 <img width="1189" height="835" alt="image" src="https://github.com/user-attachments/assets/e1da11bd-28ad-4668-8dd7-e37a182fa02c" />
 
