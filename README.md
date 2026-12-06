@@ -15,7 +15,7 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 
 <img width="1180" height="515" alt="image" src="https://github.com/user-attachments/assets/9b8e8aac-9195-449d-9183-e334ca42c38f" />
 
-<img width="1232" height="745" alt="image" src="https://github.com/user-attachments/assets/13fd74b3-70b5-4283-8916-ff8b1ea8faa9" />
+<img width="1612" height="975" alt="image" src="https://github.com/user-attachments/assets/f701f456-d452-473d-90df-327bcb60e333" />
 
 <img width="1168" height="531" alt="image" src="https://github.com/user-attachments/assets/ca51f961-8ae5-4fe6-b307-0d461edc5a1b" />
 
