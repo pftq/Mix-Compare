@@ -9,11 +9,11 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 
 <img width="1203" height="402" alt="image" src="https://github.com/user-attachments/assets/092264ab-d1df-4f33-9b61-f054944ceefb" />
 
-<img width="1121" height="517" alt="image" src="https://github.com/user-attachments/assets/349f227e-83b8-434b-9b07-38157e650cc9" />
+<img width="1151" height="603" alt="image" src="https://github.com/user-attachments/assets/b51ab1f0-fa59-4934-9457-ae7591aed18b" />
 
 <img width="1123" height="735" alt="image" src="https://github.com/user-attachments/assets/1c103985-7e8b-4839-a173-81d7affa89ee" />
 
-<img width="1189" height="835" alt="image" src="https://github.com/user-attachments/assets/e1da11bd-28ad-4668-8dd7-e37a182fa02c" />
+<img width="1180" height="515" alt="image" src="https://github.com/user-attachments/assets/9b8e8aac-9195-449d-9183-e334ca42c38f" />
 
 <img width="1232" height="745" alt="image" src="https://github.com/user-attachments/assets/13fd74b3-70b5-4283-8916-ff8b1ea8faa9" />
 
