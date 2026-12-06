@@ -13,8 +13,6 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 
 <img width="1123" height="735" alt="image" src="https://github.com/user-attachments/assets/1c103985-7e8b-4839-a173-81d7affa89ee" />
 
-<img width="1513" height="810" alt="image" src="https://github.com/user-attachments/assets/daa52b8c-2e56-4b71-bb67-e4e3b1f2e39a" />
-
 <img width="1189" height="835" alt="image" src="https://github.com/user-attachments/assets/e1da11bd-28ad-4668-8dd7-e37a182fa02c" />
 
 <img width="1232" height="745" alt="image" src="https://github.com/user-attachments/assets/13fd74b3-70b5-4283-8916-ff8b1ea8faa9" />
