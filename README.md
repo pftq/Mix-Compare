@@ -17,12 +17,13 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 
 <img width="1612" height="975" alt="image" src="https://github.com/user-attachments/assets/f701f456-d452-473d-90df-327bcb60e333" />
 
-<img width="1168" height="531" alt="image" src="https://github.com/user-attachments/assets/ca51f961-8ae5-4fe6-b307-0d461edc5a1b" />
+<img width="1116" height="430" alt="image" src="https://github.com/user-attachments/assets/4434934f-86d9-45da-a8b8-45b9859f3258" />
 
 And finally objective proof that OG Waterflame had better sound.
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
 <img width="1408" height="1117" alt="image" src="https://github.com/user-attachments/assets/0bc1c0b1-da36-421a-b5a6-f2906e0c69e2" />
 
+<hr />
 Credits (where many of the formulas/thresholds/standards come from):
 -  Loudness & LRA: ITU-R BS.1770-4 / EBU R128 (K-weighting filter coefficients, 400 ms gating blocks, and 10th–95th percentile Loudness Range).
 -  Biquad Filters (Sibilance / High-Pass): Robert Bristow-Johnson's Audio EQ Cookbook (standard 2nd-order digital biquad formulas)
@@ -30,4 +31,4 @@ Credits (where many of the formulas/thresholds/standards come from):
 -  True Peak Estimation: 4x Catmull-Rom cubic interpolation (approximation of oversampled inter-sample peaks).
 -  Audio Engine: Native browser Web Audio API (AudioContext & OfflineAudioContext).
 
-License: © 2026 pftq · Licensed under GNU AGPL-3.0 (free to use; derivatives or hosted versions must keep credit and stay open-source).
+License: © 2026 pftq. All rights reserved. Free for personal/commercial use; no hosting, redistribution, or derivative works.
