@@ -17,3 +17,7 @@ You can also download and run it offline in the Releases tab.
 
 <img width="1168" height="531" alt="image" src="https://github.com/user-attachments/assets/ca51f961-8ae5-4fe6-b307-0d461edc5a1b" />
 
+And finally objective proof that OG Waterflame had better sound.
+<img width="1026" height="842" alt="image" src="https://github.com/user-attachments/assets/d74df0a3-7086-4e2f-a88b-80d21b8b37b9" />
+
+<img width="931" height="740" alt="image" src="https://github.com/user-attachments/assets/0371b1a1-a505-4839-9f4e-4b1d23d33db3" />
