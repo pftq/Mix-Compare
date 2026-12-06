@@ -9,10 +9,12 @@ You can also download and run it offline in the Releases tab.
 
 <img width="1227" height="436" alt="image" src="https://github.com/user-attachments/assets/5f09427a-ff67-48da-ac80-468773d41b11" />
 
+<img width="1189" height="835" alt="image" src="https://github.com/user-attachments/assets/e1da11bd-28ad-4668-8dd7-e37a182fa02c" />
+
 <img width="1181" height="627" alt="image" src="https://github.com/user-attachments/assets/7061737a-3d66-4ca6-ad55-60c7c5134bd1" />
 
 <img width="1208" height="583" alt="image" src="https://github.com/user-attachments/assets/e905ac14-2daf-4286-b4f4-9f0fa4c0da6a" />
 
 <img width="1168" height="531" alt="image" src="https://github.com/user-attachments/assets/ca51f961-8ae5-4fe6-b307-0d461edc5a1b" />
 
-<img width="1023" height="826" alt="image" src="https://github.com/user-attachments/assets/3aecef7b-17c6-4f02-b2eb-ae403e153dc7" />
+<img width="1270" height="1025" alt="image" src="https://github.com/user-attachments/assets/d0310dad-eb55-477d-83d7-6c485d6c34f8" />
