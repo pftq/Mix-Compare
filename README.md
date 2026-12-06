@@ -11,4 +11,6 @@ You can also download and run it offline in the Releases tab.
 
 <img width="1181" height="627" alt="image" src="https://github.com/user-attachments/assets/7061737a-3d66-4ca6-ad55-60c7c5134bd1" />
 
+<img width="1208" height="583" alt="image" src="https://github.com/user-attachments/assets/e905ac14-2daf-4286-b4f4-9f0fa4c0da6a" />
+
 <img width="1168" height="531" alt="image" src="https://github.com/user-attachments/assets/ca51f961-8ae5-4fe6-b307-0d461edc5a1b" />
