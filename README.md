@@ -5,7 +5,7 @@ Simple tool that Waterflame and I use to objectively prove we're not hearing thi
 
 Try it live on my site here: https://www.pftq.com/mixcompare/
 
-You can also download and run it offline in the Releases tab.
+
 
 <img width="1203" height="402" alt="image" src="https://github.com/user-attachments/assets/092264ab-d1df-4f33-9b61-f054944ceefb" />
 
