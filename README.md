@@ -1,7 +1,7 @@
 # Mix-Compare
 Sanity-check and compare mixes and mastering.
 
-Simple tool that Waterflame and I use to objectively prove we're not hearing things in our head (usually because we can hear things other people can't).  Basic DSP analysis to gauge when vocals are too forward or behind, high-end is too harsh, etc.
+Simple tool that Waterflame and I use to objectively prove we're not hearing things in our head (usually because we can hear things other people can't).  Basic DSP analysis to gauge when vocals are too forward or behind, high-end is too harsh, etc.  The actual analysis is sometimes good, sometimes bad; it's more for relative comparison between mixes of the same song to be sure you actually heard the difference you think there is.
 
 Try it live on my site here: https://www.pftq.com/mixcompare/
 
