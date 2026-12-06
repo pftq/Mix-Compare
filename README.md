@@ -23,3 +23,11 @@ And finally objective proof that OG Waterflame had better sound.
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
 <img width="1408" height="1117" alt="image" src="https://github.com/user-attachments/assets/0bc1c0b1-da36-421a-b5a6-f2906e0c69e2" />
 
+Credits (where many of the formulas/thresholds/standards come from):
+-  Loudness & LRA: ITU-R BS.1770-4 / EBU R128 (K-weighting filter coefficients, 400 ms gating blocks, and 10th–95th percentile Loudness Range).
+-  Biquad Filters (Sibilance / High-Pass): Robert Bristow-Johnson's Audio EQ Cookbook (standard 2nd-order digital biquad formulas)
+-  Spectrum Analysis: Standard Cooley-Tukey Radix-2 FFT with a Hann window.
+-  True Peak Estimation: 4x Catmull-Rom cubic interpolation (approximation of oversampled inter-sample peaks).
+-  Audio Engine: Native browser Web Audio API (AudioContext & OfflineAudioContext).
+
+License: © 2026 pftq · Licensed under GNU AGPL-3.0 (free to use; derivatives or hosted versions must keep credit and stay open-source).
