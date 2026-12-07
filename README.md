@@ -15,10 +15,11 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 <img width="1096" height="869" alt="image" src="https://github.com/user-attachments/assets/9d2ccef6-0775-4e38-8c28-772d735e9342" />
 
 # Indie and J-Pop examples... 
-<img width="1138" height="518" alt="image" src="https://github.com/user-attachments/assets/88ca9de9-5e14-4674-947e-338140c4c706" />
+<img width="1434" height="656" alt="image" src="https://github.com/user-attachments/assets/d28c7fdc-5f63-46e4-918b-5cf5c09b8a4b" />
+
 
 # Commercial release examples...
-<img width="1136" height="536" alt="image" src="https://github.com/user-attachments/assets/f62e4519-ea6f-4430-a2ae-dfe7e130db1e" />
+<img width="1426" height="682" alt="image" src="https://github.com/user-attachments/assets/f00bbf16-a5b8-434d-9c94-1fe803fe99fd" />
 
 
 # And finally objective proof that OG Waterflame had better sound. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
