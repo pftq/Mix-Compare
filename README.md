@@ -14,14 +14,18 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 
 <img width="1096" height="869" alt="image" src="https://github.com/user-attachments/assets/9d2ccef6-0775-4e38-8c28-772d735e9342" />
 
+# Indie and J-Pop examples... 
 <img width="1138" height="518" alt="image" src="https://github.com/user-attachments/assets/88ca9de9-5e14-4674-947e-338140c4c706" />
 
+# Commercial release examples...
+<img width="1136" height="536" alt="image" src="https://github.com/user-attachments/assets/f62e4519-ea6f-4430-a2ae-dfe7e130db1e" />
 
-And finally objective proof that OG Waterflame had better sound. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
+
+# And finally objective proof that OG Waterflame had better sound. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
 <img width="1250" height="560" alt="image" src="https://github.com/user-attachments/assets/0a827c01-fd95-470a-85ff-6c766cffe96c" />
 
-And ParagonX9's classic tracks of course passing with flying colors.
+# And ParagonX9's classic tracks of course passing with flying colors.
 <img width="1484" height="741" alt="image" src="https://github.com/user-attachments/assets/7d82f8dc-aeec-450d-a2e7-c91dc4a3b47b" />
 
 
