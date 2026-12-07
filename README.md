@@ -24,6 +24,8 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 # It detects crackle and pops too...
 <img width="1165" height="308" alt="image" src="https://github.com/user-attachments/assets/ed9a41a2-5d66-4f6a-bee8-c865c8b1441b" />
 
+# Detecting 10khz sibilance for people who can't hear it
+<img width="955" height="871" alt="image" src="https://github.com/user-attachments/assets/7b20a90a-1d93-44a7-af4d-7eeaa175fbbc" />
 
 # And finally objective proof that old Waterflame was better. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
