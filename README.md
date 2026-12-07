@@ -25,7 +25,7 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 <img width="1165" height="308" alt="image" src="https://github.com/user-attachments/assets/ed9a41a2-5d66-4f6a-bee8-c865c8b1441b" />
 
 
-# And finally objective proof that OG Waterflame had better sound. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
+# And finally objective proof that old Waterflame was better. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
 <img width="1250" height="560" alt="image" src="https://github.com/user-attachments/assets/0a827c01-fd95-470a-85ff-6c766cffe96c" />
 
