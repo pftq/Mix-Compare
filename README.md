@@ -9,15 +9,11 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 
 <img width="1203" height="402" alt="image" src="https://github.com/user-attachments/assets/092264ab-d1df-4f33-9b61-f054944ceefb" />
 
-<img width="1151" height="603" alt="image" src="https://github.com/user-attachments/assets/b51ab1f0-fa59-4934-9457-ae7591aed18b" />
+<img width="1162" height="643" alt="image" src="https://github.com/user-attachments/assets/56a92810-7530-4bdd-be3f-68c5dd2b77ad" />
 
-<img width="1123" height="735" alt="image" src="https://github.com/user-attachments/assets/1c103985-7e8b-4839-a173-81d7affa89ee" />
 
-<img width="1180" height="515" alt="image" src="https://github.com/user-attachments/assets/9b8e8aac-9195-449d-9183-e334ca42c38f" />
+<img width="1096" height="869" alt="image" src="https://github.com/user-attachments/assets/9d2ccef6-0775-4e38-8c28-772d735e9342" />
 
-<img width="1612" height="975" alt="image" src="https://github.com/user-attachments/assets/f701f456-d452-473d-90df-327bcb60e333" />
-
-<img width="1116" height="430" alt="image" src="https://github.com/user-attachments/assets/4434934f-86d9-45da-a8b8-45b9859f3258" />
 
 And finally objective proof that OG Waterflame had better sound.
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
