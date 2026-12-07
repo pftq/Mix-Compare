@@ -21,6 +21,9 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 # Commercial release examples...
 <img width="1426" height="682" alt="image" src="https://github.com/user-attachments/assets/f00bbf16-a5b8-434d-9c94-1fe803fe99fd" />
 
+# It detects crackle and pops too...
+<img width="1165" height="308" alt="image" src="https://github.com/user-attachments/assets/ed9a41a2-5d66-4f6a-bee8-c865c8b1441b" />
+
 
 # And finally objective proof that OG Waterflame had better sound. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
