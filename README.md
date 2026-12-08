@@ -29,8 +29,7 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 # and 10khz sibilance for people who can't hear it
 <img width="1039" height="90" alt="image" src="https://github.com/user-attachments/assets/b6803f6a-5491-4103-8649-3c41474d5abf" />
 <img width="921" height="532" alt="image" src="https://github.com/user-attachments/assets/61a8c6ec-e498-4c92-8341-43b0b4893075" />
-<img width="1220" height="718" alt="image" src="https://github.com/user-attachments/assets/210eed31-b98b-4c2d-840b-c4eb5043a721" />
-
+<img width="1236" height="733" alt="image" src="https://github.com/user-attachments/assets/134f6090-2c02-4c8f-96fa-fe0072ac2f61" />
 
 # And finally objective proof that OG Waterflame mixed better. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
