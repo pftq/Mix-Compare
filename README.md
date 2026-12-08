@@ -33,6 +33,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 # and 10khz sibilance for people who can't hear it
 <img width="1039" height="90" alt="image" src="https://github.com/user-attachments/assets/b6803f6a-5491-4103-8649-3c41474d5abf" />
 <img width="921" height="532" alt="image" src="https://github.com/user-attachments/assets/61a8c6ec-e498-4c92-8341-43b0b4893075" />
+<img width="1488" height="702" alt="image" src="https://github.com/user-attachments/assets/dc40d75e-ef15-46bb-ae2d-de3cb63c6b87" />
 <img width="1236" height="733" alt="image" src="https://github.com/user-attachments/assets/134f6090-2c02-4c8f-96fa-fe0072ac2f61" />
 
 # And finally objective proof that OG Waterflame mixed better. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
