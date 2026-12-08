@@ -1,7 +1,9 @@
 # MixCompare
 Sanity-check and compare mixes and mastering. Pure DSP analysis, no AI. 
 
-Everything runs locally on your computer only.  Nothing is uploaded or sent online You can disconnect the internet after loading the page, and it'll still analyze your music just fine.
+Everything runs locally on your computer only.  Nothing is uploaded or sent online. You can disconnect the internet after loading the page, and it'll still analyze your music just fine.
+
+<hr />
 
 This is a simple tool that we are starting to use lately to objectively prove we're not hearing things in our head (usually because we can hear things other people can't).  Detects when vocals are too forward or behind, high-end is too harsh, sibilance, crackling/pops, stereo too wide, etc.  It turns out a lot of things we check for in mastering and mixing can actually be calculated to specific rules/formulas (see credits, many are industry standard), but obviously there always are exceptions or if you're trying to do something deliberate. It's more useful for relative comparison between mixes of the same song to be sure you actually heard the difference you think there is and for convincing others who don't believe you.
 
@@ -9,7 +11,7 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 
 I think what's been most interesting developing this script is seeing just how many commercial mixes pass on this even though it's purely rule-based.  It's pretty much confirmed for me there really is a fixed mathematical formula to good mixing/mastering, and it really is not subjective or based on taste since it's so consistent across all major label songs and genres (despite what so many people keep telling me otherwise).
 
-
+<hr />
 
 <img width="1203" height="402" alt="image" src="https://github.com/user-attachments/assets/092264ab-d1df-4f33-9b61-f054944ceefb" />
 
