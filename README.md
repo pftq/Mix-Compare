@@ -23,7 +23,7 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 <img width="1389" height="641" alt="image" src="https://github.com/user-attachments/assets/4969d14c-2beb-47be-8670-7fd64b93b907" />
 
 # It detects crackle and pops too...
-<img width="1165" height="308" alt="image" src="https://github.com/user-attachments/assets/ed9a41a2-5d66-4f6a-bee8-c865c8b1441b" />
+<img width="1468" height="395" alt="image" src="https://github.com/user-attachments/assets/cdc22768-15b1-4b23-89d3-0a3fe51a5f2b" />
 
 # and 10khz sibilance for people who can't hear it
 <img width="1039" height="90" alt="image" src="https://github.com/user-attachments/assets/b6803f6a-5491-4103-8649-3c41474d5abf" />
