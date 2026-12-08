@@ -22,6 +22,7 @@ I think what's been most interesting developing this script is seeing just how m
 
 # Commercial release examples...
 <img width="1426" height="682" alt="image" src="https://github.com/user-attachments/assets/f00bbf16-a5b8-434d-9c94-1fe803fe99fd" />
+<img width="1187" height="504" alt="image" src="https://github.com/user-attachments/assets/82796b98-0bce-4ff8-aa2d-89d95b7b4ad5" />
 <img width="1389" height="641" alt="image" src="https://github.com/user-attachments/assets/4969d14c-2beb-47be-8670-7fd64b93b907" />
 
 # It detects crackle and pops too...
