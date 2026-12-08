@@ -38,7 +38,8 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 <img width="1484" height="741" alt="image" src="https://github.com/user-attachments/assets/7d82f8dc-aeec-450d-a2e7-c91dc4a3b47b" />
 
 # And my own personal track record I have to tout after being told for so many years I didn't know what I was doing. :(
-<img width="1422" height="717" alt="image" src="https://github.com/user-attachments/assets/540106e9-1a93-4d8b-b6a5-ab0b17f26198" />
+<img width="1120" height="585" alt="image" src="https://github.com/user-attachments/assets/190e7b52-62d1-4ce9-ae95-4bdb0aac058b" />
+
 
 <hr />
 
