@@ -24,7 +24,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 
 # Commercial release examples...
 <img width="1426" height="682" alt="image" src="https://github.com/user-attachments/assets/f00bbf16-a5b8-434d-9c94-1fe803fe99fd" />
-<img width="1389" height="641" alt="image" src="https://github.com/user-attachments/assets/4969d14c-2beb-47be-8670-7fd64b93b907" />
+<img width="1133" height="615" alt="image" src="https://github.com/user-attachments/assets/b76f0de6-be10-4831-a5f6-12fce8e355cf" />
 <img width="1150" height="628" alt="image" src="https://github.com/user-attachments/assets/93487f4b-8b5c-43e2-8cfe-5d13271abcc5" />
 
 # It detects crackle and pops too...
