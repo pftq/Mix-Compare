@@ -37,7 +37,8 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 # And of course, classic ParagonX9 passes with flying colors.
 <img width="1484" height="741" alt="image" src="https://github.com/user-attachments/assets/7d82f8dc-aeec-450d-a2e7-c91dc4a3b47b" />
 
-
+# And my own personal track record I have to tout after being told for so many years I didn't know what I was doing. :(
+<img width="1126" height="565" alt="image" src="https://github.com/user-attachments/assets/c64bd379-805b-411a-a289-af8adb5792f8" />
 
 <hr />
 
