@@ -28,7 +28,7 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 <img width="1039" height="90" alt="image" src="https://github.com/user-attachments/assets/b6803f6a-5491-4103-8649-3c41474d5abf" />
 <img width="955" height="871" alt="image" src="https://github.com/user-attachments/assets/7b20a90a-1d93-44a7-af4d-7eeaa175fbbc" />
 
-# And finally objective proof that old Waterflame mixed better. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
+# And finally objective proof that OG Waterflame mixed better. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
 <img width="1250" height="560" alt="image" src="https://github.com/user-attachments/assets/0a827c01-fd95-470a-85ff-6c766cffe96c" />
 
