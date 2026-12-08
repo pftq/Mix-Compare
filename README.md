@@ -21,7 +21,6 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 # Commercial release examples...
 <img width="1426" height="682" alt="image" src="https://github.com/user-attachments/assets/f00bbf16-a5b8-434d-9c94-1fe803fe99fd" />
 <img width="1389" height="641" alt="image" src="https://github.com/user-attachments/assets/4969d14c-2beb-47be-8670-7fd64b93b907" />
-<img width="1112" height="547" alt="image" src="https://github.com/user-attachments/assets/04ab2fad-c936-4432-a690-9a1972270337" />
 
 # It detects crackle and pops too...
 <img width="1468" height="395" alt="image" src="https://github.com/user-attachments/assets/cdc22768-15b1-4b23-89d3-0a3fe51a5f2b" />
