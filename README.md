@@ -1,5 +1,6 @@
 # MixCompare
-Sanity-check and compare mixes and mastering. Pure DSP analysis, no AI (you can disconnect the internet after loading the page and it'll still analyze your music just fine).
+Sanity-check and compare mixes and mastering. Pure DSP analysis, no AI. 
+Everything runs locally on your computer only.  Nothing is uploaded or sent online You can disconnect the internet after loading the page, and it'll still analyze your music just fine.
 
 This is a simple tool that we are starting to use lately to objectively prove we're not hearing things in our head (usually because we can hear things other people can't).  Detects when vocals are too forward or behind, high-end is too harsh, sibilance, crackling/pops, stereo too wide, etc.  It turns out a lot of things we check for in mastering and mixing can actually be calculated to specific rules/formulas (see credits, many are industry standard), but obviously there always are exceptions or if you're trying to do something deliberate. It's more useful for relative comparison between mixes of the same song to be sure you actually heard the difference you think there is and for convincing others who don't believe you.
 
