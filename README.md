@@ -37,6 +37,9 @@ Try it live on my site here: https://www.pftq.com/mixcompare/
 # And of course, classic ParagonX9 passes with flying colors.
 <img width="1484" height="741" alt="image" src="https://github.com/user-attachments/assets/7d82f8dc-aeec-450d-a2e7-c91dc4a3b47b" />
 
+# As does Lappy who produces amazing vocal songs.
+<img width="1105" height="577" alt="image" src="https://github.com/user-attachments/assets/0e24871a-300e-4ec9-8c57-99e2729527da" />
+
 # And my own personal track record I have to tout after being told for so many years I didn't know what I was doing. :(
 <img width="1120" height="585" alt="image" src="https://github.com/user-attachments/assets/190e7b52-62d1-4ce9-ae95-4bdb0aac058b" />
 
