@@ -38,7 +38,7 @@ I think what's been most interesting developing this script is seeing just how m
 <img width="1488" height="1057" alt="image" src="https://github.com/user-attachments/assets/716ab756-2727-4258-ade7-397722d254df" />
 <img width="1250" height="560" alt="image" src="https://github.com/user-attachments/assets/0a827c01-fd95-470a-85ff-6c766cffe96c" />
 
-# And of course, classic ParagonX9 passes with flying colors.
+# And of course, ParagonX9 passes with flying colors.
 <img width="1484" height="741" alt="image" src="https://github.com/user-attachments/assets/7d82f8dc-aeec-450d-a2e7-c91dc4a3b47b" />
 
 # As does Lappy who produces amazing vocal songs.
