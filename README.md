@@ -5,7 +5,7 @@ This is a simple tool that Waterflame and I are starting to use lately to object
 
 Try it live on my site here: https://www.pftq.com/mixcompare/
 
-I think what's been most interesting developing this script is seeing just how many commercial mixes pass on this even though it's purely rule-based.  It's pretty much confirmed for me there really is a fixed mathematical formula to good mixing/mastering, and it really is not subjective or based on taste since it's so consistent across all major label songs and genres (despite what so many people keep telling me otherwise).  The other thing I learned is there's no distinction between a well-mastered vocal song and well-mastered instrumental; the good instrumentals pass the same mastering checks as good songs, and the toggle on this tool is just cosmetic / placebo. 
+I think what's been most interesting developing this script is seeing just how many commercial mixes pass on this even though it's purely rule-based.  It's pretty much confirmed for me there really is a fixed mathematical formula to good mixing/mastering, and it really is not subjective or based on taste since it's so consistent across all major label songs and genres (despite what so many people keep telling me otherwise).  The other thing I learned is there's no distinction between a well-mastered vocal song and well-mastered instrumental; the good instrumentals pass the same mastering checks as good songs, and the toggle on this tool is just placebo. 
 
 Everything runs locally on your computer only.  Nothing is uploaded or sent online. You can disconnect the internet after loading the page, and it'll still analyze your music just fine.
 
