@@ -5,6 +5,8 @@ This is a simple tool that we are starting to use lately to objectively prove we
 
 Try it live on my site here: https://www.pftq.com/mixcompare/
 
+I think what's been most interesting developing this script is seeing just how many commercial mixes pass on this.  It's pretty much confirmed for me there really is a fixed mathematical formula good mixing/mastering, and it really is not subjective or based on taste since it's so consistent across all major label songs and genres.
+
 
 
 <img width="1203" height="402" alt="image" src="https://github.com/user-attachments/assets/092264ab-d1df-4f33-9b61-f054944ceefb" />
