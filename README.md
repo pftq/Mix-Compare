@@ -1,5 +1,5 @@
 # MixCompare
-Sanity-check and compare mixes and mastering. Pure DSP analysis, no AI. 
+Sanity-check and compare mixes and mastering. Pure DSP analysis (not AI). 
 
 Try it live on my site here: https://www.pftq.com/mixcompare/
 
