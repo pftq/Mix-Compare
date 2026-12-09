@@ -11,7 +11,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 
 <hr />
 
-<img width="1203" height="402" alt="image" src="https://github.com/user-attachments/assets/092264ab-d1df-4f33-9b61-f054944ceefb" />
+<img width="1180" height="393" alt="image" src="https://github.com/user-attachments/assets/934ebcc8-c67e-465b-9612-d2fc2697dd04" />
 
 <img width="1162" height="643" alt="image" src="https://github.com/user-attachments/assets/56a92810-7530-4bdd-be3f-68c5dd2b77ad" />
 
