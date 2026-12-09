@@ -31,8 +31,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 <img width="1468" height="395" alt="image" src="https://github.com/user-attachments/assets/cdc22768-15b1-4b23-89d3-0a3fe51a5f2b" />
 
 # and 10khz sibilance for people who can't hear it
-<img width="1039" height="90" alt="image" src="https://github.com/user-attachments/assets/b6803f6a-5491-4103-8649-3c41474d5abf" />
-<img width="921" height="532" alt="image" src="https://github.com/user-attachments/assets/61a8c6ec-e498-4c92-8341-43b0b4893075" />
+<img width="1133" height="551" alt="image" src="https://github.com/user-attachments/assets/8281f788-74c6-4b88-b4e3-0d6459ca8cb7" />
 <img width="1488" height="702" alt="image" src="https://github.com/user-attachments/assets/dc40d75e-ef15-46bb-ae2d-de3cb63c6b87" />
 <img width="1236" height="733" alt="image" src="https://github.com/user-attachments/assets/134f6090-2c02-4c8f-96fa-fe0072ac2f61" />
 
