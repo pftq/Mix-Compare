@@ -18,7 +18,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 
 <img width="1096" height="869" alt="image" src="https://github.com/user-attachments/assets/9d2ccef6-0775-4e38-8c28-772d735e9342" />
 
-# Indie and J-Pop examples... 
+# Indie Pop and J-Pop examples... 
 <img width="1434" height="656" alt="image" src="https://github.com/user-attachments/assets/d28c7fdc-5f63-46e4-918b-5cf5c09b8a4b" />
 
 
