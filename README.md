@@ -45,7 +45,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 # And of course, ParagonX9 passes with flying colors.
 <img width="1484" height="741" alt="image" src="https://github.com/user-attachments/assets/7d82f8dc-aeec-450d-a2e7-c91dc4a3b47b" />
 
-# As does many other Newgrounds classics
+# As do many other Newgrounds classics
 <img width="1792" height="1430" alt="image" src="https://github.com/user-attachments/assets/8e6d4726-4c6b-47f5-8bbf-20b1a0e89f45" />
 
 # As does Lappy who produces amazing vocal songs.
