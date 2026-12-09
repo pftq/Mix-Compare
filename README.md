@@ -11,8 +11,6 @@ What's been most interesting developing this script is seeing just how many comm
 
 Everything runs locally on your computer only.  Nothing is uploaded or sent online. You can disconnect the internet after loading the page, and it'll still analyze your music just fine.
 
-*Bonus: Another interesting thing I found out is that there really isn't a different way to judge vocal vs instrumental songs; good instrumentals pass the same checks as good songs, which was a surprise.
-
 <hr />
 
 <img width="1173" height="367" alt="image" src="https://github.com/user-attachments/assets/154f7f8c-b6bc-4b37-8e13-50c7a8459c9d" />
