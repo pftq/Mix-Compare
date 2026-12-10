@@ -28,7 +28,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 
 # Commercial release examples...
 <img width="1426" height="682" alt="image" src="https://github.com/user-attachments/assets/f00bbf16-a5b8-434d-9c94-1fe803fe99fd" />
-<img width="1133" height="615" alt="image" src="https://github.com/user-attachments/assets/b76f0de6-be10-4831-a5f6-12fce8e355cf" />
+<img width="1702" height="924" alt="image" src="https://github.com/user-attachments/assets/629fa086-86cf-401b-99de-2ffa2cca9476" />
 <img width="1150" height="628" alt="image" src="https://github.com/user-attachments/assets/93487f4b-8b5c-43e2-8cfe-5d13271abcc5" />
 <img width="1418" height="874" alt="image" src="https://github.com/user-attachments/assets/7f976325-2878-4960-a6f2-c50fdc662804" />
 
