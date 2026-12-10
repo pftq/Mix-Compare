@@ -30,7 +30,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 <img width="1426" height="682" alt="image" src="https://github.com/user-attachments/assets/f00bbf16-a5b8-434d-9c94-1fe803fe99fd" />
 <img width="1702" height="924" alt="image" src="https://github.com/user-attachments/assets/629fa086-86cf-401b-99de-2ffa2cca9476" />
 <img width="1150" height="628" alt="image" src="https://github.com/user-attachments/assets/93487f4b-8b5c-43e2-8cfe-5d13271abcc5" />
-<img width="1418" height="874" alt="image" src="https://github.com/user-attachments/assets/7f976325-2878-4960-a6f2-c50fdc662804" />
+<img width="1597" height="985" alt="image" src="https://github.com/user-attachments/assets/63a03b01-c62c-45b0-9f4e-688c6ba372eb" />
 
 # It detects crackle and pops too...
 <img width="1468" height="395" alt="image" src="https://github.com/user-attachments/assets/cdc22768-15b1-4b23-89d3-0a3fe51a5f2b" />
