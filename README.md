@@ -17,7 +17,8 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 
 <img width="1173" height="367" alt="image" src="https://github.com/user-attachments/assets/154f7f8c-b6bc-4b37-8e13-50c7a8459c9d" />
 
-<img width="1162" height="643" alt="image" src="https://github.com/user-attachments/assets/56a92810-7530-4bdd-be3f-68c5dd2b77ad" />
+<img width="1686" height="933" alt="image" src="https://github.com/user-attachments/assets/8f391c11-cceb-492c-9206-1b9c67d5ebf8" />
+
 
 
 <img width="1096" height="869" alt="image" src="https://github.com/user-attachments/assets/9d2ccef6-0775-4e38-8c28-772d735e9342" />
