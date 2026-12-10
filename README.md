@@ -31,7 +31,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 <img width="755" height="656" alt="image" src="https://github.com/user-attachments/assets/feebeb30-f96a-401f-88cc-8f027ea8c8ba" />
 
 # and also detects over-carving with EQ ("hollowed out backing")
-<img width="753" height="824" alt="image" src="https://github.com/user-attachments/assets/bd67778c-bdc4-4311-b79d-2d35bec86f61" />
+<img width="1139" height="934" alt="image" src="https://github.com/user-attachments/assets/ff864b29-95eb-4a70-8736-75cf7f416546" />
 
 <hr />
 
