@@ -37,7 +37,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 <img width="969" height="572" alt="image" src="https://github.com/user-attachments/assets/107c0440-6c7c-40f4-89d8-583fd22efaa9" />
 <img width="1236" height="733" alt="image" src="https://github.com/user-attachments/assets/134f6090-2c02-4c8f-96fa-fe0072ac2f61" />
 
-# And finally objective proof that OG Waterflame mixed better. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
+# And finally objective proof that OG Waterflame had better mastering. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
 <img width="1250" height="560" alt="image" src="https://github.com/user-attachments/assets/55c9eed6-7681-4068-a493-05037f9a6f42" />
 <img width="1250" height="560" alt="image" src="https://github.com/user-attachments/assets/0a827c01-fd95-470a-85ff-6c766cffe96c" />
 
