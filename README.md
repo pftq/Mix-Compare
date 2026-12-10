@@ -30,7 +30,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 <img width="969" height="572" alt="image" src="https://github.com/user-attachments/assets/107c0440-6c7c-40f4-89d8-583fd22efaa9" />
 <img width="755" height="656" alt="image" src="https://github.com/user-attachments/assets/feebeb30-f96a-401f-88cc-8f027ea8c8ba" />
 
-# and also detects over-carving with EQ ("hollowed out backing")
+# and also detects over-carved backing with EQ ("hollowed out")
 <img width="1139" height="934" alt="image" src="https://github.com/user-attachments/assets/ff864b29-95eb-4a70-8736-75cf7f416546" />
 
 <hr />
