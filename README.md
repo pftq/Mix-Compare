@@ -29,7 +29,7 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 # and 10khz sibilance for people who can't hear it
 <img width="1133" height="551" alt="image" src="https://github.com/user-attachments/assets/8281f788-74c6-4b88-b4e3-0d6459ca8cb7" />
 <img width="969" height="572" alt="image" src="https://github.com/user-attachments/assets/107c0440-6c7c-40f4-89d8-583fd22efaa9" />
-<img width="1236" height="733" alt="image" src="https://github.com/user-attachments/assets/134f6090-2c02-4c8f-96fa-fe0072ac2f61" />
+<img width="747" height="647" alt="image" src="https://github.com/user-attachments/assets/6b5caf46-8540-4426-94ff-368f7a2038e9" />
 
 # and also detects over-carving with EQ ("hollowed out backing")
 <img width="747" height="818" alt="image" src="https://github.com/user-attachments/assets/69373d9a-81f4-41e6-b8c7-5ec5fb2a1894" />
