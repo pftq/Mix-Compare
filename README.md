@@ -9,7 +9,7 @@ This is a simple tool I've been developing recently, mainly so Waterflame and I 
 
 What's been most interesting developing this script is seeing just how many commercial songs pass with flying colors on this even though it's purely rule-based (didn't require AI or machine learning algos!).  It's pretty much confirmed for me there really is a fixed mathematical formula for this, and it really is not subjective or based on taste since it's so consistent across all major label songs and genres (despite so many people keep telling me otherwise).
 
-Note: This might be more mastering than mixing depending on who you ask - the lines seem to blur a lot lately, and often times you cannot fix an issue without going back to the mix as well.  This mainly checks for technical problems (see metrics further down) and should be used when the song is nearly done.
+Note: This might be more mastering than mixing depending on who you ask - the lines seem to blur a lot lately.  This mainly checks for technical problems (see metrics further down) and should be used when the song is nearly done.
 
 Everything runs locally on your computer only.  Nothing is uploaded or sent online. You can disconnect the internet after loading the page, and it'll still analyze your music just fine.
 
