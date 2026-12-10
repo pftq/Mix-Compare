@@ -23,6 +23,21 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 
 <img width="1096" height="869" alt="image" src="https://github.com/user-attachments/assets/9d2ccef6-0775-4e38-8c28-772d735e9342" />
 
+# It detects crackle and pops too...
+<img width="1468" height="395" alt="image" src="https://github.com/user-attachments/assets/cdc22768-15b1-4b23-89d3-0a3fe51a5f2b" />
+
+# and 10khz sibilance for people who can't hear it
+<img width="1133" height="551" alt="image" src="https://github.com/user-attachments/assets/8281f788-74c6-4b88-b4e3-0d6459ca8cb7" />
+<img width="969" height="572" alt="image" src="https://github.com/user-attachments/assets/107c0440-6c7c-40f4-89d8-583fd22efaa9" />
+<img width="1236" height="733" alt="image" src="https://github.com/user-attachments/assets/134f6090-2c02-4c8f-96fa-fe0072ac2f61" />
+
+# and also detects over-carving with EQ ("hollowed out backing")
+<img width="747" height="818" alt="image" src="https://github.com/user-attachments/assets/69373d9a-81f4-41e6-b8c7-5ec5fb2a1894" />
+
+<hr />
+
+# Examples
+
 # Indie Pop and J-Pop examples... 
 <img width="2086" height="754" alt="image" src="https://github.com/user-attachments/assets/404f8815-96c0-4699-ac4e-b3123149770c" />
 
@@ -31,14 +46,6 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 <img width="1702" height="924" alt="image" src="https://github.com/user-attachments/assets/629fa086-86cf-401b-99de-2ffa2cca9476" />
 <img width="1150" height="628" alt="image" src="https://github.com/user-attachments/assets/93487f4b-8b5c-43e2-8cfe-5d13271abcc5" />
 <img width="1597" height="985" alt="image" src="https://github.com/user-attachments/assets/63a03b01-c62c-45b0-9f4e-688c6ba372eb" />
-
-# It detects crackle and pops too...
-<img width="1468" height="395" alt="image" src="https://github.com/user-attachments/assets/cdc22768-15b1-4b23-89d3-0a3fe51a5f2b" />
-
-# and 10khz sibilance for people who can't hear it
-<img width="1133" height="551" alt="image" src="https://github.com/user-attachments/assets/8281f788-74c6-4b88-b4e3-0d6459ca8cb7" />
-<img width="969" height="572" alt="image" src="https://github.com/user-attachments/assets/107c0440-6c7c-40f4-89d8-583fd22efaa9" />
-<img width="1236" height="733" alt="image" src="https://github.com/user-attachments/assets/134f6090-2c02-4c8f-96fa-fe0072ac2f61" />
 
 # And finally objective proof that OG Waterflame had better mastering. [Waterflame's reaction](https://youtu.be/G88OdVTVtZ8)
 <img width="1250" height="560" alt="image" src="https://github.com/user-attachments/assets/55c9eed6-7681-4068-a493-05037f9a6f42" />
