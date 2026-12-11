@@ -33,9 +33,13 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 # and also detects over-carved backing ("hollowed out")
 <img width="1124" height="961" alt="image" src="https://github.com/user-attachments/assets/e1ee24dd-08f3-42ab-a34f-c3d84d74955d" />
 
+# and you can check any metric across hundreds of songs with Batch Compare to figure out what's really industry standard
+<img width="1026" height="888" alt="image" src="https://github.com/user-attachments/assets/4c71d3d8-4df3-463c-8fb5-521026dc80bc" />
+
+
 <hr />
 
-# Examples
+# Examples of passing songs
 
 # Indie Pop and J-Pop examples... 
 <img width="2086" height="754" alt="image" src="https://github.com/user-attachments/assets/404f8815-96c0-4699-ac4e-b3123149770c" />
