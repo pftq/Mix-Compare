@@ -25,6 +25,9 @@ Everything runs locally on your computer only.  Nothing is uploaded or sent onli
 # It detects crackle and pops too...
 <img width="1468" height="395" alt="image" src="https://github.com/user-attachments/assets/cdc22768-15b1-4b23-89d3-0a3fe51a5f2b" />
 
+# and excessive hiss/noise-floor caused by bad limiters or plugins
+<img width="801" height="756" alt="image" src="https://github.com/user-attachments/assets/17e34ce4-034c-4d91-9f68-d08e1a74581c" />
+
 # and 10khz sibilance for people who can't hear it
 <img width="1133" height="551" alt="image" src="https://github.com/user-attachments/assets/8281f788-74c6-4b88-b4e3-0d6459ca8cb7" />
 <img width="969" height="572" alt="image" src="https://github.com/user-attachments/assets/107c0440-6c7c-40f4-89d8-583fd22efaa9" />
